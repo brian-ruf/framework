@@ -25,7 +25,8 @@
   "zerobias": {
     "package": "gb.mds.v2024.framework",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-gb-mds": "latest"
