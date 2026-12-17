@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-owasp-spvs-v2_0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OWASP Secure Pipeline Verification Standard (SPVS) 2.0",
   "author": "team@zerobias.com",
   "license": "CC-BY-SA-4.0",
