@@ -26,7 +26,8 @@
     "package": "scf.scf.2024_4.framework",
     "migrates-from": "@auditlogic/framework-complianceforge-scf-2024.4",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-scf-scf": "latest"
