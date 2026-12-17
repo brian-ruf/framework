@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0-uat.0",
-  "branch": "fix/us_ny-dfs-2023-above-private",
+  "version": "2.2.0-dev.0",
+  "branch": "dev",
   "sourceHash": "9b24af8899e31484d47e6e9cdf7560b5a09642fd744a642056876c1c77200b86",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
