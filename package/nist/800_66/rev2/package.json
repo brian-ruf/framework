@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-800_66-rev2",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "NIST SP 800-66 Rev. 2 - Implementing the HIPAA Security Rule: A Cybersecurity Resource Guide",
   "author": "team@neverfail.com",
   "license": "ISC",

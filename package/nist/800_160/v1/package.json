@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-800_160-v1",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "NIST SP 800-160 Vol. 1 - Systems Security Engineering",
   "author": "team@neverfail.com",
   "license": "ISC",

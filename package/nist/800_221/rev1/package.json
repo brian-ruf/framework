@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-800_221-rev1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NIST SP 800-221 Rev. 1 (Initial Public Draft) - Enterprise Impact of Information and Communications Technology Risk",
   "author": "team@zerobias.com",
   "license": "ISC",

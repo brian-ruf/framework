@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-80053-rev5",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "NIST SP 800-53 Rev. 5 - Security and Privacy Controls for Information Systems and Organizations",
   "author": "team@zerobias.com",
   "license": "ISC",

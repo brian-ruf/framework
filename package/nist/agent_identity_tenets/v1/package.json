@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-agent_identity_tenets-v1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NIST Design Tenets for Agent Identity Management Systems",
   "author": "team@zerobias.com",
   "license": "ISC",
