@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "branch": "fix/scf-strm-missing-elements",
+  "version": "2.0.2-uat.0",
+  "branch": "task/repoMaintenance-2-batch-2",
   "sourceHash": "ee4fdc49489e77f5e5cc6f83e9d39b9b04fc7eaaa6e60407e2511740940d3c5e",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },

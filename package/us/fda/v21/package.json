@@ -25,7 +25,8 @@
   "zerobias": {
     "package": "us.fda.v21.framework",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-us-fda": "latest"
