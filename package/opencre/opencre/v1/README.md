@@ -1,52 +1,25 @@
-# OpenCRE Framework Package
+# Open Common Requirement Enumeration
 
-This package contains the OpenCRE (Open Common Requirement Enumeration) security framework for ZeroBias.
+Framework package for **Open Common Requirement Enumeration** in the ZeroBias catalog. OpenCRE is an open source project that links security standards and guidelines to one shared set of requirements, called Common Requirement Enumerations (CREs). This package holds the CREs as a tree under five top-level topics; names and descriptions are the same text.
 
-## About OpenCRE
+## What it covers
+| Part | What it is |
+|---|---|
+| Technical application security controls | Authentication, sessions, access control, input and output protection, secure storage, AI security controls (361 elements) |
+| Development processes for security | Design, build and deploy, verification, supply chain management (60 elements) |
+| Governance processes for security | Security governance, assurance, analysis and documentation (37 elements) |
+| Operating processes for security | Detection and response, access control processes, facilities management (27 elements) |
+| Cross-cutting concerns | Topics that span the others, such as cryptography, architecture and personal data handling (37 elements) |
 
-OpenCRE is a comprehensive security framework that links security standards, guidelines, and best practices together at the requirement level. It provides a harmonized resource for security professionals to understand relationships between different security frameworks.
+## Official resources
+| Resource | Link |
+|---|---|
+| Framework | https://opencre.org |
+| Publisher | https://opencre.org/ |
 
-## Package Contents
-
-This package includes:
-- **427 Common Requirement Enumerations (CREs)** - Core security requirements
-- **Framework mappings** - Links to NIST, OWASP, ISO 27001, and other standards
-- **Hierarchical relationships** - Parent-child relationships between requirements
-- **Cross-references** - Demonstrates relationships to other security frameworks
-
-## Framework Structure
-
-### Element Types
-- **CRE**: Common Requirement Enumeration - standardized security requirements
-
-### Supported Framework Mappings
-- **NIST 800-53 v5**: Control mappings to federal security standards
-- **OWASP ASVS**: Application Security Verification Standard
-- **OWASP SAMM**: Software Assurance Maturity Model
-- **Cloud Controls Matrix**: Cloud security controls
-- **ISO 27001**: Information security management standards
-- **NIST SSDF**: Secure Software Development Framework
-- **CWE**: Common Weakness Enumeration
-- **CAPEC**: Common Attack Pattern Enumeration
-
-## Usage
-
-### Validation
-```bash
-npm run validate
-```
-
-### Dependency Management
-```bash
-npm run correct:deps
-```
-
-### Publishing
-```bash
-npm run nx:publish
-```
-
-
-## Data Sources
-
-This framework is derived from the OpenCRE project, which aggregates and harmonizes security requirements from multiple industry standards and guidelines.
+## Package
+| | |
+|---|---|
+| npm | `@zerobias-org/framework-opencre-opencre-v1` |
+| Package code | `opencre.opencre.v1.framework` |
+| Files | `index.yml` (framework metadata), `elements/` (522 `.yml` files) |
