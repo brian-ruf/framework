@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-bundle",
-  "version": "0.0.88",
+  "version": "0.0.89",
   "description": "All installable frameworks",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -108,7 +108,7 @@
     "@zerobias-org/framework-us-hipaa-v2013": "2.0.2",
     "@zerobias-org/framework-us-mars_e-v2": "2.0.2",
     "@zerobias-org/framework-us_ca-cpra-2022": "2.0.2",
-    "@zerobias-org/framework-us_ny-dfs-2023": "2.0.4",
+    "@zerobias-org/framework-us_ny-dfs-2023": "2.2.0",
     "@zerobias-org/framework-us_or-cpa-v1": "2.0.2",
     "@zerobias-org/framework-us_tn-ipa-v1": "2.0.2",
     "@zerobias-org/framework-us_tx-cdpa-v1": "2.0.2"
