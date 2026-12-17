@@ -23,7 +23,8 @@
   "zerobias": {
     "package": "owasp.asvs.v4_0_3.framework",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "type": "module",
   "scripts": {
