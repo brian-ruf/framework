@@ -24,7 +24,8 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "framework",
-    "package": "csa.aarm.v1.framework"
+    "package": "csa.aarm.v1.framework",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-csa-aarm": "latest"
