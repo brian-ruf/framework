@@ -24,7 +24,8 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "framework",
-    "package": "gsa.fedramp.20x.framework"
+    "package": "gsa.fedramp.20x.framework",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-gsa-fedramp": "latest"
