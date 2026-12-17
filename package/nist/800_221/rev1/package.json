@@ -23,7 +23,8 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "framework",
-    "package": "nist.800_221.rev1.framework"
+    "package": "nist.800_221.rev1.framework",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-nist-800_221": "latest"

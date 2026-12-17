@@ -25,7 +25,8 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "framework",
-    "package": "nist.label.2022.framework"
+    "package": "nist.label.2022.framework",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-nist-label": "latest"

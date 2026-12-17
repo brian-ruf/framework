@@ -23,7 +23,8 @@
   "zerobias": {
     "dataloader-version": "1.0.0",
     "import-artifact": "framework",
-    "package": "nist.agent_identity_tenets.v1.framework"
+    "package": "nist.agent_identity_tenets.v1.framework",
+    "documentation": "README.md"
   },
   "dependencies": {
     "@zerobias-org/suite-nist-agent_identity_tenets": "latest"

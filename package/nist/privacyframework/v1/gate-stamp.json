@@ -1,6 +1,6 @@
 {
-  "version": "3.0.1-dev.0",
-  "branch": "dev",
+  "version": "3.0.1-uat.0",
+  "branch": "task/repoMaintenance-2-batch-3",
   "sourceHash": "bed2fa9571fe0f24e12db74833d1e56d8c383d46b250a5e66ab20ec1a9c1fc2c",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },
