@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "branch": "fix/scf-updater-element-content-rules",
+  "version": "1.0.1-uat.0",
+  "branch": "task/repoMaintenance-2-batch-4",
   "sourceHash": "fbca7d54bc6a629aabd4dde8a90a091e7805b7f819d88da3f0f2adc4eb7fc4d3",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },

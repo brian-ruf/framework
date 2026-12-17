@@ -23,7 +23,8 @@
   "zerobias": {
     "package": "owasp.samm.v1_0.framework",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "type": "module",
   "scripts": {
