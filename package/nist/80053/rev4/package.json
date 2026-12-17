@@ -24,7 +24,8 @@
   "zerobias": {
     "package": "nist.80053.rev4.framework",
     "import-artifact": "framework",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   },
   "type": "module",
   "scripts": {
