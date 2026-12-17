@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "branch": "task/task-14-a-small",
+  "version": "1.0.1-uat.0",
+  "branch": "task/repoMaintenance-2",
   "sourceHash": "7cdc2682fdf51b45cac3a51b294411369f75c0694b4f37647e37c798f1a43b18",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },
