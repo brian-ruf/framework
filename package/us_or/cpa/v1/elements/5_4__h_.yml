@@ -1,5 +1,6 @@
 id: a33d9b5d-85a0-4446-9ae7-a75f08ea06bd
 externalId: 5(4)(h)
 name: 5(4)(h)
-description: Requires a clear description of any processing for targeted advertising or significant profiling, and a procedure for consumers to opt out.
+description: Superseded by Section 5(4)(h).
 elementType: control
+deprecate: true  # superseded by `section_5_4__h_`

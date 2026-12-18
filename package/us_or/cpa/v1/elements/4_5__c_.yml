@@ -1,5 +1,6 @@
 id: 9f0adaa0-ee39-43c9-83a0-6f3983a5b766
 externalId: 4(5)(c)
 name: 4(5)(c)
-description: Provide information the consumer requests once during any 12-month period without charge to the consumer.
+description: Superseded by Section 4(5)(c).
 elementType: control
+deprecate: true  # superseded by `section_4_5__c_`

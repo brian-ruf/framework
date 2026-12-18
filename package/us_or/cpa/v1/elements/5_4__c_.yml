@@ -1,5 +1,6 @@
 id: 5f58f96d-a35a-4700-a4fe-dd8b7dc3ef8d
 externalId: 5(4)(c)
 name: 5(4)(c)
-description: Requires describing how a consumer may exercise their rights, including how to appeal a denied request.
+description: Superseded by Section 5(4)(c).
 elementType: control
+deprecate: true  # superseded by `section_5_4__c_`

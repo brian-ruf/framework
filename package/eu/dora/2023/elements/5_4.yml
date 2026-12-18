@@ -1,5 +1,6 @@
 id: e9c825a6-f72c-4f7e-8087-88d3fadf4cd3
 externalId: "5.4"
 name: "5.4"
-description: EU Digital Operational Resilience Act (DORA) - 5.4
+description: Superseded by Article 5.4.
 elementType: control
+deprecate: true  # superseded by `article_5_4`

@@ -3,17 +3,18 @@
 Framework package for **OR - Consumer Privacy Act (SB 619)** in the ZeroBias catalog. The Oregon Consumer Privacy Act (Senate Bill 619, 2023) gives Oregon consumers rights over their personal data and sets duties for the businesses that control or process it. In effect since 2024-07-01; codified at ORS 646A.570 to 646A.589.
 
 ## Catalog notes
-- Every provision is listed twice, once as "3(1)" and once as "Section 3(1)", with text in both.
+- The bare numbers (3(1)(b), …) are retired duplicates of the "Section n" elements.
 
 ## What it covers
 | Part | What it is |
 |---|---|
-| Consumer rights | Section 3: access, copy, correction, deletion, opting out (20 elements) |
-| Requests and appeals | Section 4: how controllers respond, authorized agents (28 elements) |
-| Controller duties | Section 5: what controllers must and must not do, including the privacy notice (56 elements) |
-| Processor duties | Section 6: following the controller's instructions, contracts (26 elements) |
-| Deidentified data | Section 7: safeguards and oversight (10 elements) |
-| Data protection assessments | Section 8: when they are needed and how long to keep them (10 elements) |
+| Consumer rights | Section 3: access, copy, correction, deletion, opting out (10 elements) |
+| Requests and appeals | Section 4: how controllers respond, authorized agents (14 elements) |
+| Controller duties | Section 5: what controllers must and must not do, including the privacy notice (28 elements) |
+| Processor duties | Section 6: following the controller's instructions, contracts (13 elements) |
+| Deidentified data | Section 7: safeguards and oversight (5 elements) |
+| Data protection assessments | Section 8: when they are needed and how long to keep them (5 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the Section entry with the same number (75 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -27,4 +28,4 @@ Framework package for **OR - Consumer Privacy Act (SB 619)** in the ZeroBias cat
 |---|---|
 | npm | `@zerobias-org/framework-us_or-cpa-v1` |
 | Package code | `us_or.cpa.v1.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (150 `.yml` files, 68 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (150 `.yml` files, 75 marked deprecated, 34 with a `-background.md`) |

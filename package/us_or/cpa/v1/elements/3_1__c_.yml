@@ -1,5 +1,6 @@
 id: dd83121f-5560-428c-abb4-07b328b13e19
 externalId: 3(1)(c)
 name: 3(1)(c)
-description: Consumers have the right to require a controller to delete their personal data, including data the controller obtained from other sources or derived.
+description: Superseded by Section 3(1)(c).
 elementType: control
+deprecate: true  # superseded by `section_3_1__c_`

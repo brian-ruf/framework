@@ -1,5 +1,6 @@
 id: 0ad52120-2beb-40f4-8f4a-ca7fa48ec2c9
 externalId: 6(1)(a)
 name: 6(1)(a)
-description: Requires processors to enable controllers to respond to consumer requests using appropriate technical and organizational measures.
+description: Superseded by Section 6(1)(a).
 elementType: control
+deprecate: true  # superseded by `section_6_1__a_`

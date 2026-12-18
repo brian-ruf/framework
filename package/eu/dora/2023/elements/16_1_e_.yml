@@ -1,5 +1,6 @@
 id: 639ddc10-cadc-45f6-bddf-876eff0704f1
 externalId: 16.1(e)
 name: 16.1(e)
-description: EU Digital Operational Resilience Act (DORA) - 16.1(e)
+description: Superseded by Article 16.1(e).
 elementType: control
+deprecate: true  # superseded by `article_16_1_e_`

@@ -1,5 +1,6 @@
 id: 68e1f0e2-d005-4dd9-9585-103fb3b53721
 externalId: 13.2(a)
 name: 13.2(a)
-description: EU Cyber Resilience Act - 13.2(a)
+description: Superseded by Article 13.2(a).
 elementType: control
+deprecate: true  # superseded by `article_13_2_a_`

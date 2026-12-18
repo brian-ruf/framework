@@ -1,5 +1,6 @@
 id: 2988465a-fd0e-4ea4-ad02-3c3c74efa78a
 externalId: 164.308(a)(3)(i)
 name: 164.308(a)(3)(i)
-description: HIPAA Security Rule (includes mapping to NIST SP 800-66 R2) - 164.308(a)(3)(i)
+description: Superseded by § 164.308(a)(3)(i).
 elementType: control
+deprecate: true  # superseded by `__164_308_a__3__i_`

@@ -1,5 +1,6 @@
 id: aec97785-251c-4976-8fa6-4a2bc9792704
 externalId: 6(2)(h)
 name: 6(2)(h)
-description: Requires the contract to allow the controller, its designee, or a qualified independent assessor to assess the processor's compliance measures, with results reported on request.
+description: Superseded by Section 6(2)(h).
 elementType: control
+deprecate: true  # superseded by `section_6_2__h_`

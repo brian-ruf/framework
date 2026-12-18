@@ -1,5 +1,6 @@
 id: 03702d56-5643-45af-8ebb-70bd088215c3
 externalId: "11.2"
 name: "11.2"
-description: Personal Data Protection Law (PDPL) - 11.2
+description: Superseded by Article 11.2.
 elementType: control
+deprecate: true  # superseded by `article_11_2`

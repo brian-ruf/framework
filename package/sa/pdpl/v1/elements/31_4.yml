@@ -1,5 +1,6 @@
 id: 068bed82-adad-476a-883e-f25ee50b8002
 externalId: "31.4"
 name: "31.4"
-description: Personal Data Protection Law (PDPL) - 31.4
+description: Superseded by Article 31.4.
 elementType: control
+deprecate: true  # superseded by `article_31_4`

@@ -1,5 +1,6 @@
 id: 369b7ec2-d493-4fe0-acf6-7bf16045e10b
 externalId: 28.1(a)
 name: 28.1(a)
-description: BOE-A-2022-7191 - 28.1(a)
+description: Superseded by Article 28.1(a).
 elementType: control
+deprecate: true  # superseded by `article_28_1_a_`

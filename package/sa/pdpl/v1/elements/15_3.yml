@@ -1,5 +1,6 @@
 id: 5e09a960-cda7-47bd-ae56-e5e3825edebf
 externalId: "15.3"
 name: "15.3"
-description: Personal Data Protection Law (PDPL) - 15.3
+description: Superseded by Article 15.3.
 elementType: control
+deprecate: true  # superseded by `article_15_3`

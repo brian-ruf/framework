@@ -1,5 +1,6 @@
 id: 1477d956-d68e-482f-945b-33f6c38ed5df
 externalId: 164.314(b)(1)
 name: 164.314(b)(1)
-description: HIPAA Administrative Simplification (2013) - 164.314(b)(1)
+description: Superseded by § 164.314(b)(1).
 elementType: control
+deprecate: true  # superseded by `__164_314_b__1_`

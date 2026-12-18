@@ -1,5 +1,6 @@
 id: adff0558-d090-4117-8efe-d15ae222e6ea
 externalId: "21.3"
 name: "21.3"
-description: ENISA NIS2 (Directive (EU) 2022/2555) - 21.3
+description: Superseded by Article 21.3.
 elementType: control
+deprecate: true  # superseded by `article_21_3`

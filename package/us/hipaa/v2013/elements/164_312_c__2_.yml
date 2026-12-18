@@ -1,5 +1,6 @@
 id: 60d96f3e-51fb-4e40-9f4a-ad4c68afaf8d
 externalId: 164.312(c)(2)
 name: 164.312(c)(2)
-description: HIPAA Administrative Simplification (2013) - 164.312(c)(2)
+description: Superseded by § 164.312(c)(2).
 elementType: control
+deprecate: true  # superseded by `__164_312_c__2_`

@@ -1,5 +1,6 @@
 id: 21a00e24-e025-4ede-9f4d-4c1d3f7a11ea
 externalId: 6(1)(b)
 name: 6(1)(b)
-description: Requires processors to adopt administrative, technical, and physical safeguards to protect the security and confidentiality of personal data they process.
+description: Superseded by Section 6(1)(b).
 elementType: control
+deprecate: true  # superseded by `section_6_1__b_`

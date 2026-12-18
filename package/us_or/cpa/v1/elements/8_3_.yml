@@ -1,5 +1,6 @@
 id: 4fc5afa0-2237-454d-aeda-514d85665f95
 externalId: 8(3)
 name: 8(3)
-description: The Attorney General may require a controller to provide relevant data protection assessments for an investigation, without waiving applicable privileges.
+description: Superseded by Section 8(3).
 elementType: control
+deprecate: true  # superseded by `section_8_3_`

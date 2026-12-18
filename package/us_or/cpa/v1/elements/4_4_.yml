@@ -1,5 +1,6 @@
 id: 9c1e5a61-8e2f-4a6b-bb21-6abdd8755bde
 externalId: 4(4)
 name: 4(4)
-description: A consumer may designate an authorized agent, including via browser or device settings, to opt out of a controller's processing on their behalf, subject to verification.
+description: Superseded by Section 4(4).
 elementType: control
+deprecate: true  # superseded by `section_4_4_`

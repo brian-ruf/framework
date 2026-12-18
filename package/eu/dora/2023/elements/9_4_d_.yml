@@ -1,5 +1,6 @@
 id: 9e68d40b-6eeb-4dbe-bf53-2344485eba72
 externalId: 9.4(d)
 name: 9.4(d)
-description: EU Digital Operational Resilience Act (DORA) - 9.4(d)
+description: Superseded by Article 9.4(d).
 elementType: control
+deprecate: true  # superseded by `article_9_4_d_`
