@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2-uat.0",
-  "branch": "fix/retire-repeated-elements",
+  "version": "2.0.2-dev.0",
+  "branch": "dev",
   "sourceHash": "9e5cc67cfa4e93b1facdfa39a7d50117c3cdb4bb80d7c24950f7aaf33c36e36a",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
