@@ -1,0 +1,6 @@
+id: 9ccaefe8-255f-41c8-bde3-9e03e9dfe66c
+externalId: "92.4"
+name: "92.4"
+description: Superseded by Article 92.4.
+elementType: control
+deprecate: true  # superseded by `article_92_4`

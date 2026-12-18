@@ -1,0 +1,6 @@
+id: 64d0025c-d7e4-4c87-b252-adbbad4c3769
+externalId: "18.3"
+name: "18.3"
+description: Superseded by Article 18.3.
+elementType: control
+deprecate: true  # superseded by `article_18_3`

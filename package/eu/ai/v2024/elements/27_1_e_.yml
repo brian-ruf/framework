@@ -1,0 +1,6 @@
+id: ca5adaf4-dfe8-4da3-ae25-f03dabca57fa
+externalId: "27.1(e)"
+name: "27.1(e)"
+description: Superseded by Article 27.1(e).
+elementType: control
+deprecate: true  # superseded by `article_27_1_e`

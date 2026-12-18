@@ -1,0 +1,6 @@
+id: 93d7e32f-8dcb-455c-948a-15ea0a65d814
+externalId: "16(f)"
+name: "16(f)"
+description: Superseded by Article 16(f).
+elementType: control
+deprecate: true  # superseded by `article_16_f`

@@ -1,0 +1,6 @@
+id: 0d545301-b5e6-4bf9-bd30-d9e7aa113ca2
+externalId: "72.1"
+name: "72.1"
+description: Superseded by Article 72.1.
+elementType: control
+deprecate: true  # superseded by `article_72_1`

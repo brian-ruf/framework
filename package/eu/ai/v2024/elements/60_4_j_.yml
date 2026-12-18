@@ -1,0 +1,6 @@
+id: eca02f12-e905-46bc-977a-aae2e531bac9
+externalId: "60.4(j)"
+name: "60.4(j)"
+description: Superseded by Article 60.4(j).
+elementType: control
+deprecate: true  # superseded by `article_60_4_j`

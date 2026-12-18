@@ -1,0 +1,6 @@
+id: 0324e40c-786a-40ae-9faa-7b1ae2cc5f50
+externalId: "9.5(b)"
+name: "9.5(b)"
+description: Superseded by Article 9.5(b).
+elementType: control
+deprecate: true  # superseded by `article_9_5_b`

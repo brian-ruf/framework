@@ -19,6 +19,7 @@ Framework package for **EU Artificial Intelligence (AI) Act (Regulation (EU) 202
 | Real-world testing | Testing high-risk systems outside sandboxes, and informed consent (Articles 60 and 61; 23 elements) |
 | Post-market monitoring and enforcement | Monitoring, serious incident reporting, corrective action, information requests and evaluations (Articles 72 to 93; 21 elements) |
 | Transitional rules | Models already on the market (Article 111; 1 element) |
+| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (279 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -32,4 +33,4 @@ Framework package for **EU Artificial Intelligence (AI) Act (Regulation (EU) 202
 |---|---|
 | npm | `@zerobias-org/framework-eu-ai-v2024` |
 | Package code | `eu.ai.v2024.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (283 `.yml` files, 166 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (562 `.yml` files, 279 marked deprecated, 166 with a `-background.md`) |

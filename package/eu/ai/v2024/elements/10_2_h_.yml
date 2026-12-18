@@ -1,0 +1,6 @@
+id: 5639d832-a8e5-4a52-a3a1-62d95d92bfb5
+externalId: "10.2(h)"
+name: "10.2(h)"
+description: Superseded by Article 10.2(h).
+elementType: control
+deprecate: true  # superseded by `article_10_2_h`
