@@ -1,5 +1,6 @@
 id: 167aad5c-ec89-4d1b-930a-e34a5829f70b
 externalId: "14"
 name: "14"
-description: Personal Data Protection Law (PDPL) - 14
+description: Superseded by Article 14.
 elementType: control
+deprecate: true  # superseded by `article_14`

@@ -1,5 +1,6 @@
 id: 4676b045-8e18-4ac2-acc6-df1c51c10107
 externalId: "5"
 name: "5"
-description: EU Cyber Resilience Act - 5
+description: Superseded by Article 5.
 elementType: control
+deprecate: true  # superseded by `article_5`

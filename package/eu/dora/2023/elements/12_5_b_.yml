@@ -1,5 +1,6 @@
 id: 44b56e02-7ef3-44c5-929f-a4dab49bf3e7
 externalId: 12.5(b)
 name: 12.5(b)
-description: EU Digital Operational Resilience Act (DORA) - 12.5(b)
+description: Superseded by Article 12.5(b).
 elementType: control
+deprecate: true  # superseded by `article_12_5_b_`

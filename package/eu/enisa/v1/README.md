@@ -4,7 +4,7 @@ Framework package for **ENISA NIS2 v1** in the ZeroBias catalog. Cybersecurity r
 
 ## Catalog notes
 - The name says ENISA, but the source is a European Commission act: document C(2024) 7151, published as Implementing Regulation (EU) 2024/2690 of 17 October 2024.
-- The URL in index.yml covers only the annex. The Article 21 and 23 elements come from Directive (EU) 2022/2555, and each also appears a second time by number only, with no text.
+- The URL in index.yml covers only the annex. The Article 21 and 23 elements come from Directive (EU) 2022/2555; their number-only entries are retired duplicates.
 
 ## What it covers
 | Part | What it is |
@@ -24,7 +24,7 @@ Framework package for **ENISA NIS2 v1** in the ZeroBias catalog. Cybersecurity r
 | Environmental and physical security | Supporting utilities, physical threats, perimeter and access (Annex point 13; 19 elements) |
 | Directive Article 21 | Cybersecurity risk-management measures (15 elements) |
 | Directive Article 23 | Reporting obligations (15 elements) |
-| Number-only entries | The Article 21 and 23 provisions listed again by number, without text (30 elements) |
+| Number-only entries | Deprecated duplicates of the Article 21 and 23 entries (30 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -39,4 +39,4 @@ Framework package for **ENISA NIS2 v1** in the ZeroBias catalog. Cybersecurity r
 |---|---|
 | npm | `@zerobias-org/framework-eu-enisa-v1` |
 | Package code | `eu.enisa.v1.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (411 `.yml` files, 112 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (411 `.yml` files, 30 marked deprecated, 112 with a `-background.md`) |

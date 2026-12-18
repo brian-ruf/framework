@@ -1,5 +1,6 @@
 id: b4796057-a5b7-46d7-8a19-76a34664c06c
 externalId: 5(4)(e)
 name: 5(4)(e)
-description: Requires describing all categories of third parties with which the controller shares personal data, sufficient for consumers to understand each type.
+description: Superseded by Section 5(4)(e).
 elementType: control
+deprecate: true  # superseded by `section_5_4__e_`

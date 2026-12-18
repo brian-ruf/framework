@@ -1,5 +1,6 @@
 id: c194e6f8-193c-4269-a4d9-1eb0956efa29
 externalId: "11.3"
 name: "11.3"
-description: EU Digital Operational Resilience Act (DORA) - 11.3
+description: Superseded by Article 11.3.
 elementType: control
+deprecate: true  # superseded by `article_11_3`

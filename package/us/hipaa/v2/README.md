@@ -3,7 +3,7 @@
 Framework package for **HIPAA Security Rule (includes mapping to NIST SP 800-66 R2)** in the ZeroBias catalog. The HIPAA Security Rule (45 CFR Part 164, Subpart C) sets national standards for protecting electronic protected health information held by covered entities and their business associates.
 
 ## Catalog notes
-- Every provision is listed twice: once with text, and once as a bare section number without text. 87 elements have no text.
+- The bare section numbers (164.306(a)(1), …) are retired duplicates of the "§" elements.
 - The framework name mentions a mapping to NIST SP 800-66 Revision 2. The package files contain no such mapping.
 
 ## What it covers
@@ -15,7 +15,7 @@ Framework package for **HIPAA Security Rule (includes mapping to NIST SP 800-66 
 | Technical safeguards | 164.312 (12 elements) |
 | Organizational requirements | 164.314 (10 elements) |
 | Policies, procedures and documentation | 164.316 (6 elements) |
-| Number-only entries | The same provisions again, as bare section numbers without text (87 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the § entry with the same number (87 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -30,4 +30,4 @@ Framework package for **HIPAA Security Rule (includes mapping to NIST SP 800-66 
 |---|---|
 | npm | `@zerobias-org/framework-us-hipaa-v2` |
 | Package code | `us.hipaa.v2.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (174 `.yml` files, 29 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (174 `.yml` files, 87 marked deprecated, 29 with a `-background.md`) |

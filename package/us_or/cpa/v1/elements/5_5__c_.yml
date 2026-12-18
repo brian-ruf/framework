@@ -1,5 +1,6 @@
 id: 89f7169d-e0e9-4b77-9d7a-b05c305dfc25
 externalId: 5(5)(c)
 name: 5(5)(c)
-description: Requires allowing a consumer or authorized agent to send an opt-out preference signal via a compliant platform, technology, or mechanism.
+description: Superseded by Section 5(5)(c).
 elementType: control
+deprecate: true  # superseded by `section_5_5__c_`

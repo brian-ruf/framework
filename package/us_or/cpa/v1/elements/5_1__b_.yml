@@ -1,5 +1,6 @@
 id: e104bdfa-c6ac-4fd0-9962-05937a5fbd57
 externalId: 5(1)(b)
 name: 5(1)(b)
-description: Requires limiting collection of personal data to what is adequate, relevant, and reasonably necessary for the controller's specified purposes.
+description: Superseded by Section 5(1)(b).
 elementType: control
+deprecate: true  # superseded by `section_5_1__b_`

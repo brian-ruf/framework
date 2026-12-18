@@ -1,5 +1,6 @@
 id: 1f267498-56a0-4b98-a856-c6f06165a59a
 externalId: 5(1)(c)
 name: 5(1)(c)
-description: Requires establishing safeguards for personal data equivalent to those required for personal information, appropriate to its volume and nature.
+description: Superseded by Section 5(1)(c).
 elementType: control
+deprecate: true  # superseded by `section_5_1__c_`

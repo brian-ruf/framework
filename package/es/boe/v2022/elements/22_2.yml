@@ -1,5 +1,6 @@
 id: eb3a8cf4-d73e-4eec-8a47-2ac85fd53f97
 externalId: "22.2"
 name: "22.2"
-description: BOE-A-2022-7191 - 22.2
+description: Superseded by Article 22.2.
 elementType: control
+deprecate: true  # superseded by `article_22_2`

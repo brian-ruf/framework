@@ -1,5 +1,6 @@
 id: 9be519aa-fbe8-40f5-9414-e153d767ca41
 externalId: 164.310(d)(2)(i)
 name: 164.310(d)(2)(i)
-description: HIPAA Security Rule (includes mapping to NIST SP 800-66 R2) - 164.310(d)(2)(i)
+description: Superseded by § 164.310(d)(2)(i).
 elementType: control
+deprecate: true  # superseded by `__164_310_d__2__i_`

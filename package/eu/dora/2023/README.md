@@ -3,7 +3,7 @@
 Framework package for **EU Digital Operational Resilience Act (DORA)** in the ZeroBias catalog. DORA, Regulation (EU) 2022/2554, sets rules for how banks, insurers, investment firms and other financial entities in the European Union manage ICT risk. It has applied since 2025-01-17. This package covers selected articles between Article 4 and Article 45.
 
 ## Catalog notes
-- Every provision appears twice: once as "Article n" with a description, and once by number only with no text.
+- The number-only entries (4.1, 4.2, …) are retired duplicates of the "Article n" elements.
 
 ## What it covers
 | Part | What it is |
@@ -14,7 +14,7 @@ Framework package for **EU Digital Operational Resilience Act (DORA)** in the Ze
 | Resilience testing | Testing programme and threat-led penetration testing (Articles 24 to 27; 31 elements) |
 | ICT third-party risk | Principles, concentration risk, contract terms, critical providers (Articles 28 to 31; 57 elements) |
 | Information sharing | Arrangements for sharing cyber threat information (Article 45; 6 elements) |
-| Number-only entries | The same provisions listed again by number, without text (241 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (241 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -27,4 +27,4 @@ Framework package for **EU Digital Operational Resilience Act (DORA)** in the Ze
 |---|---|
 | npm | `@zerobias-org/framework-eu-dora-2023` |
 | Package code | `eu.dora.2023.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (482 `.yml` files, 140 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (482 `.yml` files, 241 marked deprecated, 140 with a `-background.md`) |

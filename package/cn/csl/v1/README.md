@@ -10,8 +10,7 @@ Framework package for **China Cybersecurity Law of the People's Republic of Chin
 | Part | What it is |
 |---|---|
 | Articles | References to selected articles between Article 9 and Article 72 (34 elements) |
-| Article 34 sub-items | Entries 34(1) to 34(5), which repeat the Article 34(1) to 34(5) references and are not marked deprecated (5 elements) |
-| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (28 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (33 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -24,4 +23,4 @@ Framework package for **China Cybersecurity Law of the People's Republic of Chin
 |---|---|
 | npm | `@zerobias-org/framework-cn-csl-v1` |
 | Package code | `cn.csl.v1.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (67 `.yml` files, 28 marked deprecated) |
+| Files | `index.yml` (framework metadata), `elements/` (67 `.yml` files, 33 marked deprecated) |

@@ -1,5 +1,6 @@
 id: ddd03088-cf22-4ef0-aed6-bfd1075898f7
 externalId: 4(5)(b)
 name: 4(5)(b)
-description: Notify the consumer without undue delay and not later than 45 days after receiving the consumer's request if the controller declines to take action on the request.
+description: Superseded by Section 4(5)(b).
 elementType: control
+deprecate: true  # superseded by `section_4_5__b_`

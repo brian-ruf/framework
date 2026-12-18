@@ -1,5 +1,6 @@
 id: 53095bcf-ac84-4c66-85fa-b29fe8b7c320
 externalId: 5(2)(b)
 name: 5(2)(b)
-description: Prohibits processing sensitive data without the consumer's consent, or, for a known child, without complying with COPPA.
+description: Superseded by Section 5(2)(b).
 elementType: control
+deprecate: true  # superseded by `section_5_2__b_`

@@ -1,5 +1,6 @@
 id: fa86a1c6-0eac-4ff0-b8bd-9236a60f04f2
 externalId: 6(2)(f)
 name: 6(2)(f)
-description: Requires the processing contract to obligate the processor to make available all information the controller needs to verify the processor's compliance.
+description: Superseded by Section 6(2)(f).
 elementType: control
+deprecate: true  # superseded by `section_6_2__f_`

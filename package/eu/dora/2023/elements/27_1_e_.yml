@@ -1,5 +1,6 @@
 id: 5330c1d2-06a2-414a-81c0-d723962eac4c
 externalId: 27.1(e)
 name: 27.1(e)
-description: EU Digital Operational Resilience Act (DORA) - 27.1(e)
+description: Superseded by Article 27.1(e).
 elementType: control
+deprecate: true  # superseded by `article_27_1_e_`

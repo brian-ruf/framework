@@ -1,5 +1,6 @@
 id: 196f1136-3225-4ffd-bfc1-05a30f880434
 externalId: 19.2(b)
 name: 19.2(b)
-description: BOE-A-2022-7191 - 19.2(b)
+description: Superseded by Article 19.2(b).
 elementType: control
+deprecate: true  # superseded by `article_19_2_b_`

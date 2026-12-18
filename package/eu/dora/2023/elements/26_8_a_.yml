@@ -1,5 +1,6 @@
 id: 59318fb4-92db-4879-ad8f-95e339100f09
 externalId: 26.8(a)
 name: 26.8(a)
-description: EU Digital Operational Resilience Act (DORA) - 26.8(a)
+description: Superseded by Article 26.8(a).
 elementType: control
+deprecate: true  # superseded by `article_26_8_a_`

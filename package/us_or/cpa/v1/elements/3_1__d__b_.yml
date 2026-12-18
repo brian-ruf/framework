@@ -1,5 +1,6 @@
 id: 43fd3569-2c67-4146-a9ce-e45801298e09
 externalId: 3(1)(d)(B)
 name: 3(1)(d)(B)
-description: Selling the personal data; or
+description: Superseded by Section 3(1)(d)(B).
 elementType: control
+deprecate: true  # superseded by `section_3_1__d__b_`

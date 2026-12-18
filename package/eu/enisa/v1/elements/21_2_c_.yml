@@ -1,5 +1,6 @@
 id: 2814abac-5c34-489f-a242-6b08e136f62a
 externalId: 21.2(c)
 name: 21.2(c)
-description: ENISA NIS2 (Directive (EU) 2022/2555) - 21.2(c)
+description: Superseded by Article 21.2(c).
 elementType: control
+deprecate: true  # superseded by `article_21_2_c_`
