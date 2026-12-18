@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
-  "branch": "task/repoMaintenance-2-batch-2",
-  "sourceHash": "41909e3f78d670ae6d644784a7487332c989d72c562a5dc0da55da077ef94337",
+  "version": "2.0.2-uat.0",
+  "branch": "fix/retire-repeated-elements",
+  "sourceHash": "55402867c56c6112904e0e3ccae658ee7e6332df6ab2d6208420782565991287",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
