@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-es-royaldecree-2022",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Spain Royal Decree 311/2022",
   "author": "team@zerobias.com",
   "license": "ISC",
@@ -24,6 +24,7 @@
   ],
   "zerobias": {
     "package": "es.royaldecree.2022.framework",
+    "deprecated": true,
     "import-artifact": "framework",
     "dataloader-version": "1.0.0",
     "documentation": "README.md"
