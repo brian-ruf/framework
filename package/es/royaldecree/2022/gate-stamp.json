@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2-uat.0",
-  "branch": "chore/deprecate-es-royaldecree-2022",
+  "version": "2.0.2-dev.0",
+  "branch": "dev",
   "sourceHash": "b0cb9ea154e456c60e2a08f4725cf136058fe7b1dbb4329fed5b03d91b5945c7",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
