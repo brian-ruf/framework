@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4",
-  "branch": "task/repoMaintenance-2-batch-2",
+  "version": "2.2.0-dev.0",
+  "branch": "dev",
   "sourceHash": "bb46cbd4dcdbbc2796383dfb6a4a9d1d801eb66edce0e425341e729b6d95fca0",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
