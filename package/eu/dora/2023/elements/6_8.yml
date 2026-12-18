@@ -1,5 +1,6 @@
 id: 07e21988-740e-42d2-a7f8-a30bc135a213
 externalId: "6.8"
 name: "6.8"
-description: EU Digital Operational Resilience Act (DORA) - 6.8
+description: Superseded by Article 6.8.
 elementType: control
+deprecate: true  # superseded by `article_6_8`

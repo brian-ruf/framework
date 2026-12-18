@@ -1,5 +1,6 @@
 id: 2fa4a50e-44c1-4918-bd3e-f948eed25f97
 externalId: "24.2"
 name: "24.2"
-description: Personal Data Protection Law (PDPL) - 24.2
+description: Superseded by Article 24.2.
 elementType: control
+deprecate: true  # superseded by `article_24_2`

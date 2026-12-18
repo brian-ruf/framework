@@ -1,5 +1,6 @@
 id: aac5a60d-b7d6-489e-a3cc-b346ca5dcaf2
 externalId: "35.1"
 name: "35.1"
-description: BOE-A-2022-7191 - 35.1
+description: Superseded by Article 35.1.
 elementType: control
+deprecate: true  # superseded by `article_35_1`

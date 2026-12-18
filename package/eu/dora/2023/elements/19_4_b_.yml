@@ -1,5 +1,6 @@
 id: 94641866-d899-4669-8af9-21e15a50209b
 externalId: 19.4(b)
 name: 19.4(b)
-description: EU Digital Operational Resilience Act (DORA) - 19.4(b)
+description: Superseded by Article 19.4(b).
 elementType: control
+deprecate: true  # superseded by `article_19_4_b_`

@@ -1,5 +1,6 @@
 id: 4845d8e0-72de-421c-b6d4-a91a8a76843d
 externalId: "18.1"
 name: "18.1"
-description: Personal Data Protection Law (PDPL) - 18.1
+description: Superseded by Article 18.1.
 elementType: control
+deprecate: true  # superseded by `article_18_1`

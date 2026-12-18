@@ -1,5 +1,6 @@
 id: 0771cca8-df14-4d73-bb7b-c32a6d1410cb
 externalId: 12.6(ñ)
 name: 12.6(ñ)
-description: BOE-A-2022-7191 - 12.6(ñ)
+description: Superseded by Article 12.6(ñ).
 elementType: control
+deprecate: true  # superseded by `article_12_6___`

@@ -1,5 +1,6 @@
 id: 3c77e19f-c92d-4123-9c32-8907fcc21a16
 externalId: 164.310(d)(2)(i)
 name: 164.310(d)(2)(i)
-description: HIPAA Administrative Simplification (2013) - 164.310(d)(2)(i)
+description: Superseded by § 164.310(d)(2)(i).
 elementType: control
+deprecate: true  # superseded by `__164_310_d__2__i_`

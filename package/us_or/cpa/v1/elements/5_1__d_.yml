@@ -1,5 +1,6 @@
 id: d4aeba31-b10b-473b-8309-39fb0a0db138
 externalId: 5(1)(d)
 name: 5(1)(d)
-description: Provide an effective means by which a consumer may revoke consent a consumer gave under sections 1 to 9 of this 2023 Act to the controller's processing of the consumer's personal data.
+description: Superseded by Section 5(1)(d).
 elementType: control
+deprecate: true  # superseded by `section_5_1__d_`

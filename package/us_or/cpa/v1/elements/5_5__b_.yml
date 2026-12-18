@@ -1,5 +1,6 @@
 id: a5c56541-d283-4147-8462-aec3d924cd2a
 externalId: 5(5)(b)
 name: 5(5)(b)
-description: Requires a clear link to a webpage where a consumer may opt out of the controller's processing of their personal data, or an alternative opt-out method.
+description: Superseded by Section 5(5)(b).
 elementType: control
+deprecate: true  # superseded by `section_5_5__b_`

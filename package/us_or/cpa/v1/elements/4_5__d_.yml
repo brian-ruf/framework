@@ -1,5 +1,6 @@
 id: d54100ca-b390-4aba-ba9e-f8e4d171bb59
 externalId: 4(5)(d)
 name: 4(5)(d)
-description: Notify the consumer if the controller cannot, using commercially reasonable methods, authenticate the consumer's request without additional information from the consumer.
+description: Superseded by Section 4(5)(d).
 elementType: control
+deprecate: true  # superseded by `section_4_5__d_`

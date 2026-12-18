@@ -1,5 +1,6 @@
 id: 857e2f3e-f750-494b-a289-c8558d04d19d
 externalId: 5(2)(c)
 name: 5(2)(c)
-description: Prohibits processing a consumer's data for targeted advertising, profiling, or sale without consent if the controller knows the consumer is 13 to 15 years old.
+description: Superseded by Section 5(2)(c).
 elementType: control
+deprecate: true  # superseded by `section_5_2__c_`

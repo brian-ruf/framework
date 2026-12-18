@@ -1,5 +1,6 @@
 id: ddba21d3-671c-4f2e-94f2-c9c7b5e96aa3
 externalId: 3(2)
 name: 3(2)
-description: A controller providing a copy of personal data must provide it in a portable, and where technically feasible, readily usable format for transmission to another person.
+description: Superseded by Section 3(2).
 elementType: control
+deprecate: true  # superseded by `section_3_2_`

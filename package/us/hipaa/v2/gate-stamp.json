@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
-  "branch": "task/repoMaintenance-2-batch-2",
-  "sourceHash": "7f9bb55fd0e179616ef96f6b474ba05a20c37a5ba3ab249f3761cbe52a7f8e9d",
+  "version": "2.0.2-dev.0",
+  "branch": "dev",
+  "sourceHash": "c5baebc079d0bcfd0951ee100e7140e32b255f402b03072e6fb2dd7f6b74c540",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

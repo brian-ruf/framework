@@ -1,6 +1,6 @@
 id: 98ac4850-15e4-4934-a81c-7dbe73901a19
 externalId: 7(1)(a)(B)
 name: 7(1)(a)(B)
-description: Publicly commit to maintaining and using deidentified data without
-  attempting to reidentify the deidentified data; and
+description: Superseded by Section 7(1)(a)(B).
 elementType: control
+deprecate: true  # superseded by `section_7_1__a__b_`

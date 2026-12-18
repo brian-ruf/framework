@@ -1,5 +1,6 @@
 id: e2e07fa4-786f-4144-9f96-588bf79073e5
 externalId: 13.2(a)
 name: 13.2(a)
-description: BOE-A-2022-7191 - 13.2(a)
+description: Superseded by Article 13.2(a).
 elementType: control
+deprecate: true  # superseded by `article_13_2_a_`

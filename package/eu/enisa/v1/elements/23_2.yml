@@ -1,5 +1,6 @@
 id: 53f132f1-c6b8-4a17-a8bd-9508daba3f0b
 externalId: "23.2"
 name: "23.2"
-description: ENISA NIS2 (Directive (EU) 2022/2555) - 23.2
+description: Superseded by Article 23.2.
 elementType: control
+deprecate: true  # superseded by `article_23_2`

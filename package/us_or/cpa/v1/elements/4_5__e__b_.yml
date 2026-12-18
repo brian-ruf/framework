@@ -1,5 +1,6 @@
 id: e9d2f5bd-1e22-49a8-af59-f25a61e141a9
 externalId: 4(5)(e)(B)
 name: 4(5)(e)(B)
-description: A controller may deny a request to opt out if the controller has a good-faith, reasonable and documented belief that the request is fraudulent.
+description: Superseded by Section 4(5)(e)(B).
 elementType: control
+deprecate: true  # superseded by `section_4_5__e__b_`

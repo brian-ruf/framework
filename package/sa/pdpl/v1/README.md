@@ -3,7 +3,7 @@
 Framework package for **Personal Data Protection Law (PDPL)** in the ZeroBias catalog. Saudi Arabia's Personal Data Protection Law (PDPL) governs how personal data is collected, processed, disclosed and transferred, and gives individuals rights over their data. The Saudi Data and AI Authority (SDAIA) publishes it.
 
 ## Catalog notes
-- Every provision is listed twice: once with text, as "Article n", and once as a bare number. 70 of the 140 elements have no text.
+- The bare numbers (2.1, 2.2, …) are retired duplicates of the "Article n" elements.
 
 ## What it covers
 | Part | What it is |
@@ -19,7 +19,7 @@ Framework package for **Personal Data Protection Law (PDPL)** in the ZeroBias ca
 | Marketing | Articles 25 and 26 (4 elements) |
 | Transfers outside the Kingdom | Article 29 (3 elements) |
 | Supervision and records | Articles 30 and 31 (10 elements) |
-| Number-only entries | The same provisions again, without text (70 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (70 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -32,4 +32,4 @@ Framework package for **Personal Data Protection Law (PDPL)** in the ZeroBias ca
 |---|---|
 | npm | `@zerobias-org/framework-sa-pdpl-v1` |
 | Package code | `sa.pdpl.v1.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (140 `.yml` files, 31 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (140 `.yml` files, 70 marked deprecated, 31 with a `-background.md`) |

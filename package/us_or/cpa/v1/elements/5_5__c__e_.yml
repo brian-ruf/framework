@@ -1,5 +1,6 @@
 id: 0f101c35-6bae-40db-8c2a-6a98bc6e43c9
 externalId: 5(5)(c)(E)
 name: 5(5)(c)(E)
-description: Requires the opt-out mechanism to let the controller accurately determine that the consumer is a resident making a legitimate opt-out request.
+description: Superseded by Section 5(5)(c)(E).
 elementType: control
+deprecate: true  # superseded by `section_5_5__c__e_`

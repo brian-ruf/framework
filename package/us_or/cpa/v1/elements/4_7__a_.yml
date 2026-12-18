@@ -1,5 +1,6 @@
 id: 63835e9f-1049-44bf-b372-f5901ba5fb82
 externalId: 4(7)(a)
 name: 4(7)(a)
-description: A controller may satisfy a deletion request by deleting the data while retaining a minimal record of the request solely to ensure the data stays deleted.
+description: Superseded by Section 4(7)(a).
 elementType: control
+deprecate: true  # superseded by `section_4_7__a_`

@@ -1,5 +1,6 @@
 id: a308c551-09ef-4ec8-a867-bbdcfd6df604
 externalId: 5(2)(a)
 name: 5(2)(a)
-description: Prohibits processing personal data for purposes incompatible with the specified purposes unless the controller obtains the consumer's consent.
+description: Superseded by Section 5(2)(a).
 elementType: control
+deprecate: true  # superseded by `section_5_2__a_`

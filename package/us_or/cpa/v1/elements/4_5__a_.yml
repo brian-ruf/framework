@@ -1,5 +1,6 @@
 id: 2df87b25-0c65-4995-abdd-993ca16a7563
 externalId: 4(5)(a)
 name: 4(5)(a)
-description: Respond to a request from a consumer without undue delay and not later than 45 days after receiving the request.
+description: Superseded by Section 4(5)(a).
 elementType: control
+deprecate: true  # superseded by `section_4_5__a_`

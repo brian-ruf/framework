@@ -1,5 +1,6 @@
 id: 190f7cef-91de-446e-8806-b1342a9c3b5a
 externalId: 30.2(h)
 name: 30.2(h)
-description: EU Digital Operational Resilience Act (DORA) - 30.2(h)
+description: Superseded by Article 30.2(h).
 elementType: control
+deprecate: true  # superseded by `article_30_2_h_`

@@ -1,5 +1,6 @@
 id: aed634e1-4eda-47bd-bed8-6cd4f7d9a3fa
 externalId: 18.2.b
 name: 18.2.b
-description: Personal Data Protection Law (PDPL) - 18.2.b
+description: Superseded by Article 18.2.b.
 elementType: control
+deprecate: true  # superseded by `article_18_2_b`

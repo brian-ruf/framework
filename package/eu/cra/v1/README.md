@@ -4,7 +4,7 @@ Framework package for **EU Cyber Resilience Act** in the ZeroBias catalog. The C
 
 ## Catalog notes
 - index.yml points to the Commission's 2022 proposal, COM(2022) 454, and the elements use the proposal's article numbers. The adopted law is Regulation (EU) 2024/2847, in force since 2024-12-10, and it is numbered differently: manufacturers' obligations are Article 10 here and Article 13 in the adopted text.
-- Every provision appears twice: once as "Article n" with a description, and once by number only with no text.
+- The number-only entries (5.1, 5.2, …) are retired duplicates of the "Article n" elements.
 
 ## What it covers
 | Part | What it is |
@@ -14,7 +14,7 @@ Framework package for **EU Cyber Resilience Act** in the ZeroBias catalog. The C
 | Manufacturers | Obligations and reporting duties (Articles 10 and 11; 17 elements) |
 | Authorised representatives, importers, distributors | Duties along the supply chain (Articles 12 to 14; 23 elements) |
 | Documentation and conformity | Technical documentation and conformity assessment (Articles 23 and 24; 8 elements) |
-| Number-only entries | The same provisions listed again by number, without text (52 elements) |
+| Number-only entries | Deprecated duplicates, each superseded by the Article entry with the same number (52 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -28,4 +28,4 @@ Framework package for **EU Cyber Resilience Act** in the ZeroBias catalog. The C
 |---|---|
 | npm | `@zerobias-org/framework-eu-cra-v1` |
 | Package code | `eu.cra.v1.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (104 `.yml` files, 35 with a `-background.md`) |
+| Files | `index.yml` (framework metadata), `elements/` (104 `.yml` files, 52 marked deprecated, 35 with a `-background.md`) |
