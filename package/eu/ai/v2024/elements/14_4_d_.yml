@@ -1,0 +1,6 @@
+id: cf03f4d2-13c3-4486-8e99-93979629a1ca
+externalId: "14.4(d)"
+name: "14.4(d)"
+description: Superseded by Article 14.4(d).
+elementType: control
+deprecate: true  # superseded by `article_14_4_d`

@@ -1,0 +1,6 @@
+id: 677f1061-f42a-4088-814b-9e831e8c37f5
+externalId: "18.1(d)"
+name: "18.1(d)"
+description: Superseded by Article 18.1(d).
+elementType: control
+deprecate: true  # superseded by `article_18_1_d`

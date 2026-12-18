@@ -1,0 +1,6 @@
+id: 48130991-2837-4ad0-b026-4b5377033e2e
+externalId: "3"
+name: "3"
+description: Superseded by Article 3.
+elementType: control
+deprecate: true  # superseded by `article_3`

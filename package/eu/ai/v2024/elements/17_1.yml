@@ -1,0 +1,6 @@
+id: e97af766-d6e0-49a3-87fb-95e4397dee95
+externalId: "17.1"
+name: "17.1"
+description: Superseded by Article 17.1.
+elementType: control
+deprecate: true  # superseded by `article_17_1`

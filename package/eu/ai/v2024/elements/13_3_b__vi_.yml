@@ -1,0 +1,6 @@
+id: 02b89d14-8caf-4ceb-bb38-ce9818e8b925
+externalId: "13.3(b)(vi)"
+name: "13.3(b)(vi)"
+description: Superseded by Article 13.3(b)(vi).
+elementType: control
+deprecate: true  # superseded by `article_13_3_b__vi`
