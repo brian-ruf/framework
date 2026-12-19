@@ -4,7 +4,6 @@ Framework package for **SP 800-171 - Protecting CUI in Nonfederal Systems and Or
 
 ## Catalog notes
 - NIST withdrew Revision 2 on 2024-05-14. It is superseded by SP 800-171 Revision 3 (package `nist.800-171.rev3.framework`).
-- PL-8 is listed twice among the active NFO controls (`nfo_-_pl-8` and `nfo_pl-8`).
 
 ## What it covers
 | Part | What it is |
@@ -23,8 +22,8 @@ Framework package for **SP 800-171 - Protecting CUI in Nonfederal Systems and Or
 | Security assessment | Family 3.12, with its requirements (5 elements) |
 | System and communications protection | Family 3.13, with its requirements (17 elements) |
 | System and information integrity | Family 3.14, with its requirements (8 elements) |
-| NFO controls | Controls that Appendix E expects nonfederal organizations to satisfy routinely (62 elements) |
-| Deprecated NFO duplicates | Older copies kept only so the catalog removes them (61 elements) |
+| NFO controls | Controls that Appendix E expects nonfederal organizations to satisfy routinely (61 elements) |
+| Deprecated NFO duplicates | Older copies kept only so the catalog removes them (62 elements) |
 
 ## Official resources
 | Resource | Link |
@@ -38,4 +37,4 @@ Framework package for **SP 800-171 - Protecting CUI in Nonfederal Systems and Or
 |---|---|
 | npm | `@zerobias-org/framework-nist-800-171-rev2` |
 | Package code | `nist.800-171.rev2.framework` |
-| Files | `index.yml` (framework metadata), `elements/` (247 `.yml` files, 53 with a `-background.md`, 61 marked deprecated) |
+| Files | `index.yml` (framework metadata), `elements/` (247 `.yml` files, 52 with a `-background.md`, 62 marked deprecated) |

@@ -1,5 +1,6 @@
 id: 9b472565-1a0e-4435-b769-08392baf32f7
 externalId: NFO–PL-8
 name: NFO–PL-8
-description: Requires developing, reviewing, and updating an information security architecture integrated with the enterprise architecture and reflected in procurements.
+description: Superseded by NFO control PL-8 (element `nfo_-_pl-8`).
 elementType: control
+deprecate: true  # superseded by `nfo_-_pl-8`
