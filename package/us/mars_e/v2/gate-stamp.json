@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2-uat.0",
-  "branch": "fix/pl-8-duplicate-and-ip-1-1",
+  "version": "2.0.2-dev.0",
+  "branch": "dev",
   "sourceHash": "a1162c852bf2426f8562246ecedc820375a4a3d86ea005f4ca617ed5b2842a3d",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
