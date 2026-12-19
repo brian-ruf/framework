@@ -1,0 +1,6 @@
+id: 986c5068-5dcb-4fef-9e90-6927f4ed1752
+externalId: "21.2"
+name: "21.2"
+description: Superseded by Article 21.2.
+elementType: control
+deprecate: true  # superseded by `article_21_2`

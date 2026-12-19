@@ -1,0 +1,6 @@
+id: fb397db8-a304-4480-b926-9717506cd817
+externalId: "8.1"
+name: "8.1"
+description: Superseded by Article 8.1.
+elementType: control
+deprecate: true  # superseded by `article_8_1`

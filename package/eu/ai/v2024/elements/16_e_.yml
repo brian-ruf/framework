@@ -1,0 +1,6 @@
+id: 12b7eeee-ce03-460a-a3b1-1384c2afa87f
+externalId: "16(e)"
+name: "16(e)"
+description: Superseded by Article 16(e).
+elementType: control
+deprecate: true  # superseded by `article_16_e`

@@ -1,0 +1,6 @@
+id: cad436ce-0121-4673-a5c6-d3488ddf2836
+externalId: "60.2"
+name: "60.2"
+description: Superseded by Article 60.2.
+elementType: control
+deprecate: true  # superseded by `article_60_2`

@@ -1,0 +1,6 @@
+id: 95ba7909-b2a6-4aee-827b-784a938f012d
+externalId: "22.3(e)"
+name: "22.3(e)"
+description: Superseded by Article 22.3(e).
+elementType: control
+deprecate: true  # superseded by `article_22_3_e`

@@ -1,0 +1,6 @@
+id: af0fc134-a9bf-4653-9f85-e5a1784e2fc9
+externalId: "23.1(b)"
+name: "23.1(b)"
+description: Superseded by Article 23.1(b).
+elementType: control
+deprecate: true  # superseded by `article_23_1_b`

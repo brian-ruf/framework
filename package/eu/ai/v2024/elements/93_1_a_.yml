@@ -1,0 +1,6 @@
+id: 829868ca-53fe-4f27-8975-0643b07cf21d
+externalId: "93.1(a)"
+name: "93.1(a)"
+description: Superseded by Article 93.1(a).
+elementType: control
+deprecate: true  # superseded by `article_93_1_a`

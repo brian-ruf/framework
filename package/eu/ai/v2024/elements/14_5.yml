@@ -1,0 +1,6 @@
+id: 2d5efa26-25a4-403c-93ac-d711ba5dc14d
+externalId: "14.5"
+name: "14.5"
+description: Superseded by Article 14.5.
+elementType: control
+deprecate: true  # superseded by `article_14_5`

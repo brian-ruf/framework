@@ -1,0 +1,6 @@
+id: 6a8405a7-bc1e-4d42-a837-eb8519144cee
+externalId: "12.3(c)"
+name: "12.3(c)"
+description: Superseded by Article 12.3(c).
+elementType: control
+deprecate: true  # superseded by `article_12_3_c`

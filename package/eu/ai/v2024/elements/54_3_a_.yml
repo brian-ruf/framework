@@ -1,0 +1,6 @@
+id: b34235e4-2229-4d05-badf-8d74763769b1
+externalId: "54.3(a)"
+name: "54.3(a)"
+description: Superseded by Article 54.3(a).
+elementType: control
+deprecate: true  # superseded by `article_54_3_a`

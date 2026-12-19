@@ -1,0 +1,6 @@
+id: caa92323-0608-47c4-862e-76f793b205da
+externalId: "52.2"
+name: "52.2"
+description: Superseded by Article 52.2.
+elementType: control
+deprecate: true  # superseded by `article_52_2`

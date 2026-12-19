@@ -1,0 +1,6 @@
+id: c28b9025-294a-4faf-8280-15ede9b801c5
+externalId: "50.1"
+name: "50.1"
+description: Superseded by Article 50.1.
+elementType: control
+deprecate: true  # superseded by `article_50_1`

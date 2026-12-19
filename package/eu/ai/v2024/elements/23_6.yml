@@ -1,0 +1,6 @@
+id: 114d57b4-1dee-4e9c-9164-5ab376cf1071
+externalId: "23.6"
+name: "23.6"
+description: Superseded by Article 23.6.
+elementType: control
+deprecate: true  # superseded by `article_23_6`

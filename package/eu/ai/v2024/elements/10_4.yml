@@ -1,0 +1,6 @@
+id: c4f1126d-0fd3-4587-8c1e-c57dab391478
+externalId: "10.4"
+name: "10.4"
+description: Superseded by Article 10.4.
+elementType: control
+deprecate: true  # superseded by `article_10_4`

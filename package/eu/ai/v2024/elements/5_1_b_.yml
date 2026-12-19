@@ -1,0 +1,6 @@
+id: 4b2afd8f-1d3f-41e5-89d5-e0a52cdd3863
+externalId: "5.1(b)"
+name: "5.1(b)"
+description: Superseded by Article 5.1(b).
+elementType: control
+deprecate: true  # superseded by `article_5_1_b`
