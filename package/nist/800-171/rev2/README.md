@@ -2,9 +2,6 @@
 
 Framework package for **SP 800-171 - Protecting CUI in Nonfederal Systems and Organizations** in the ZeroBias catalog. NIST SP 800-171 Revision 2 sets security requirements for protecting Controlled Unclassified Information (CUI) in nonfederal systems and organizations, such as those of US federal contractors.
 
-## Catalog notes
-- NIST withdrew Revision 2 on 2024-05-14. It is superseded by SP 800-171 Revision 3 (package `nist.800-171.rev3.framework`).
-
 ## What it covers
 | Part | What it is |
 |---|---|

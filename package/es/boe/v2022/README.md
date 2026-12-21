@@ -2,10 +2,6 @@
 
 Framework package for **BOE-A-2022-7191** in the ZeroBias catalog. Royal Decree 311/2022 of 3 May 2022 regulates Spain's National Security Framework (Esquema Nacional de Seguridad, ENS), the basic principles and minimum requirements for protecting information and electronic services in the public sector and at the private companies that serve it. BOE-A-2022-7191 is its reference in the Boletín Oficial del Estado.
 
-## Catalog notes
-- The number-only entries (3.1, 3.2, …) are retired duplicates of the "Article n" elements.
-- The security measures in Annex II of the decree are not loaded.
-
 ## What it covers
 | Part | What it is |
 |---|---|

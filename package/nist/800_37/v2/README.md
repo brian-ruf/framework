@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-37 Rev. 2 - Risk Management Framework for Information Systems and Organizations** in the ZeroBias catalog. NIST SP 800-37 Revision 2 (December 2018) describes the Risk Management Framework (RMF), a seven-step process for managing security and privacy risk in information systems. The elements are its task numbers.
 
-## Catalog notes
-- None of the 44 elements has text. Each carries only its number.
-- Tasks C-1, S-3 and S-6 are missing.
-
 ## What it covers
 | Part | What it is |
 |---|---|

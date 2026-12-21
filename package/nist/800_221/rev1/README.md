@@ -2,9 +2,6 @@
 
 Framework package for **NIST SP 800-221 Rev. 1 (Initial Public Draft) - Enterprise Impact of Information and Communications Technology Risk** in the ZeroBias catalog. NIST SP 800-221 Revision 1 explains how programs that manage information and communications technology (ICT) risk feed an organization's enterprise risk management (ERM).
 
-## Catalog notes
-- This is an initial public draft, published 2026-10-22 with comments due 2026-12-07. The final version in force is SP 800-221 (November 2023).
-
 ## What it covers
 | Part | What it is |
 |---|---|

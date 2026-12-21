@@ -2,9 +2,6 @@
 
 Framework package for **CNCF Security Software Supply Chain Best Practices** in the ZeroBias catalog. A Cloud Native Computing Foundation (CNCF) TAG Security paper with recommended practices for securing the software supply chain, from source code to deployment. This package follows version 1 of the paper.
 
-## Catalog notes
-- CNCF TAG Security has since published version 2 of the paper, described as an update to the original. This package does not cover version 2.
-
 ## What it covers
 | Part | What it is |
 |---|---|

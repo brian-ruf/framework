@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-160 Vol. 1 - Systems Security Engineering** in the ZeroBias catalog. NIST SP 800-160 describes systems security engineering: how to build security into systems across their life cycle. The elements are section numbers from the publication.
 
-## Catalog notes
-- NIST withdrew this edition on 2018-01-03. The current one is SP 800-160 Volume 1 Revision 1, "Engineering Trustworthy Secure Systems" (November 2022).
-- None of the 38 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

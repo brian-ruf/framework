@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-172 - Enhanced Security Requirements for Protecting Controlled Unclassified Information** in the ZeroBias catalog. NIST SP 800-172 (February 2021) adds enhanced security requirements to SP 800-171 for protecting CUI in critical programs and high value assets against advanced persistent threats.
 
-## Catalog notes
-- NIST withdrew this edition on 2026-05-13. It is superseded by SP 800-172 Revision 3.
-- None of the 35 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

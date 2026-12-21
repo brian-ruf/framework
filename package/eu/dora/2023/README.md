@@ -2,9 +2,6 @@
 
 Framework package for **EU Digital Operational Resilience Act (DORA)** in the ZeroBias catalog. DORA, Regulation (EU) 2022/2554, sets rules for how banks, insurers, investment firms and other financial entities in the European Union manage ICT risk. It has applied since 2025-01-17. This package covers selected articles between Article 4 and Article 45.
 
-## Catalog notes
-- The number-only entries (4.1, 4.2, …) are retired duplicates of the "Article n" elements.
-
 ## What it covers
 | Part | What it is |
 |---|---|

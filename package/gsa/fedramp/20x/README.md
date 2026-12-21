@@ -2,9 +2,6 @@
 
 Framework package for **FedRAMP 20x** in the ZeroBias catalog. FedRAMP 20x is the US General Services Administration's certification path for cloud-native services. The elements come from the FedRAMP Consolidated Rules for 2026: the Key Security Indicators (KSIs) and the process rules that apply to the 20x track.
 
-## Catalog notes
-- `baselines/class_d.yml` has no elements. FedRAMP lists Class D as not yet available.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,9 +2,6 @@
 
 Framework package for **NIST SP 800-39 - Managing Information Security Risk** in the ZeroBias catalog. NIST SP 800-39 (March 2011) is guidance for managing information security risk across the organization, mission and information system levels. The elements are section numbers from the publication.
 
-## Catalog notes
-- None of the 12 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,10 +2,6 @@
 
 Framework package for **ENISA NIS2 Annex** in the ZeroBias catalog. The annex to the Commission regulation that details NIS2 cybersecurity risk-management measures for DNS, cloud, data centre, content delivery, managed service, online platform and trust service providers.
 
-## Catalog notes
-- The name says ENISA, but the source is a European Commission act: document C(2024) 7151, published as Implementing Regulation (EU) 2024/2690 of 17 October 2024.
-- `eu.enisa.v1.framework` holds the same annex elements plus Articles 21 and 23 of the NIS2 Directive.
-
 ## What it covers
 | Part | What it is |
 |---|---|
