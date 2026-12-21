@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-800_63b-2017",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "NIST SP 800-63B - Digital Identity Guidelines: Authentication and Lifecycle Management",
   "author": "team@neverfail.com",
   "license": "ISC",

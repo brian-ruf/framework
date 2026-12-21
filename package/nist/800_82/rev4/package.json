@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-nist-800_82-rev4",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "NIST SP 800-82 Rev. 4 (Initial Public Draft) - Guide to Operational Technology (OT) Security",
   "author": "team@zerobias.com",
   "license": "ISC",

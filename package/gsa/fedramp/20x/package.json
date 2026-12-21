@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/framework-gsa-fedramp-20x",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "FedRAMP 20x Consolidated Rules: Key Security Indicators and process rules",
   "author": "team@zerobias.com",
   "license": "ISC",
