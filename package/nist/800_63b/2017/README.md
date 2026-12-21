@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-63B - Digital Identity Guidelines: Authentication and Lifecycle Management** in the ZeroBias catalog. NIST SP 800-63B (part of SP 800-63-3) covers authentication and the life cycle of authenticators such as passwords and one-time code devices. This package is a partial mapping: it holds only seven section numbers.
 
-## Catalog notes
-- SP 800-63-4 superseded this edition on 2025-08-01 (package `nist.800_63.rev4.framework`).
-- None of the 7 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

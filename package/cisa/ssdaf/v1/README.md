@@ -2,10 +2,6 @@
 
 Framework package for **CISA Secure Software Development Attestation Form (SSDAF)** in the ZeroBias catalog. The Secure Software Development Attestation Form is the CISA common form on which software producers serving the US federal government attest that they follow specific secure development practices drawn from the NIST Secure Software Development Framework. CISA released it on 2024-03-11.
 
-## Catalog notes
-- CISA now shows the form's page under an "Archived Content" notice.
-- OMB memorandum M-26-05 (2026-01-23) rescinded M-22-18 and M-23-16, the memoranda that required the form. Agencies may still choose to use it.
-
 ## What it covers
 | Part | What it is |
 |---|---|

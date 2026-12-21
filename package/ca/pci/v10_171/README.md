@@ -2,10 +2,6 @@
 
 Framework package for **Protecting controlled information in non-Government of Canada systems and organizations (ITSP.10.171)** in the ZeroBias catalog. ITSP.10.171 is a Canadian Centre for Cyber Security publication with security requirements for protecting sensitive Government of Canada information held in contractors' and other non-government systems. It is the Canadian adaptation of NIST SP 800-171 Revision 3.
 
-## Catalog notes
-- The Cyber Centre now titles this publication "Protecting **specified** information in non-Government of Canada systems and organizations (ITSP.10.171)". index.yml still says "controlled information". The URL in index.yml redirects to the retitled page.
-- The current edition is the second release, dated 2025-10-28 (first release 2025-04-02). index.yml does not say which release these elements follow; their text still uses "CI".
-
 ## What it covers
 | Part | What it is |
 |---|---|

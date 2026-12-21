@@ -2,9 +2,6 @@
 
 Framework package for **SP 800-171A - Assessing Security Requirements for Controlled Unclassified Information** in the ZeroBias catalog. NIST SP 800-171A (June 2018) gives the assessment procedures for the original SP 800-171 security requirements. Each element is one determination an assessor makes.
 
-## Catalog notes
-- NIST withdrew this edition on 2024-05-14. It is superseded by SP 800-171A Revision 3 (package `nist.800_171a.r3.framework`).
-
 ## What it covers
 | Part | What it is |
 |---|---|

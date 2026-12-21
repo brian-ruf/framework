@@ -2,10 +2,6 @@
 
 Framework package for **ENISA NIS2 v1** in the ZeroBias catalog. Cybersecurity risk-management and reporting requirements under the NIS2 Directive, (EU) 2022/2555: the annex of the Commission regulation that details the measures for digital infrastructure and service providers, plus Articles 21 and 23 of the directive itself.
 
-## Catalog notes
-- The name says ENISA, but the source is a European Commission act: document C(2024) 7151, published as Implementing Regulation (EU) 2024/2690 of 17 October 2024.
-- The URL in index.yml covers only the annex. The Article 21 and 23 elements come from Directive (EU) 2022/2555; their number-only entries are retired duplicates.
-
 ## What it covers
 | Part | What it is |
 |---|---|

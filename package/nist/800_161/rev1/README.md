@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-161 - Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations** in the ZeroBias catalog. NIST SP 800-161 Revision 1 (May 2022) helps organizations identify, assess and manage cybersecurity risk in their supply chains (C-SCRM). The elements are its C-SCRM controls, which build on the SP 800-53 Revision 5 families.
 
-## Catalog notes
-- The URL in index.yml opens the May 2022 edition, which NIST marks as superseded. The current edition of Revision 1 includes updates as of 2024-11-01.
-- AC-4(6) has no text.
-
 ## What it covers
 | Part | What it is |
 |---|---|

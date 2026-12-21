@@ -2,9 +2,6 @@
 
 Framework package for **NIST SP 800-53 Rev. 4** in the ZeroBias catalog. NIST SP 800-53 Revision 4 is a catalog of security and privacy controls for US federal information systems and organizations.
 
-## Catalog notes
-- NIST withdrew Revision 4 on 2021-09-23. It is superseded by Revision 5 (package `nist.80053.rev5.framework`).
-
 ## What it covers
 | Part | What it is |
 |---|---|

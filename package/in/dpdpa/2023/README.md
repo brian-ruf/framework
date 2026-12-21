@@ -2,9 +2,6 @@
 
 Framework package for **Digital Personal Data Protection Act, 2023** in the ZeroBias catalog. India's Digital Personal Data Protection Act, 2023 (No. 22 of 2023, assented 2023-08-11) governs how digital personal data is processed. It sets duties for Data Fiduciaries, rights for Data Principals, and creates the Data Protection Board of India.
 
-## Catalog notes
-- The URL in index.yml returns 404. The Ministry's current copy of the Act is listed under Official resources.
-
 ## What it covers
 | Part | What it is |
 |---|---|

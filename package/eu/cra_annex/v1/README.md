@@ -2,9 +2,6 @@
 
 Framework package for **EU Cyber Resilience Act - Annexes** in the ZeroBias catalog. The Cyber Resilience Act sets cybersecurity requirements for hardware and software products with digital elements sold in the European Union. This package holds the annexes; the articles are in `eu.cra.v1.framework`.
 
-## Catalog notes
-- index.yml points to the annexes of the Commission's 2022 proposal, COM(2022) 454. The adopted law, Regulation (EU) 2024/2847, has eight annexes instead of six and different product lists: Annex III now covers important products, and critical products moved to Annex IV.
-
 ## What it covers
 | Part | What it is |
 |---|---|

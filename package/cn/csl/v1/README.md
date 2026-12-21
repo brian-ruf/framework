@@ -2,10 +2,6 @@
 
 Framework package for **China Cybersecurity Law of the People's Republic of China (China Cybersecurity Law)** in the ZeroBias catalog. China's national law on network security, adopted on 2016-11-07 and in force since 2017-06-01. It covers the duties of network operators, the protection of critical information infrastructure, and personal information. The elements are article references that point to the law; they do not contain its text.
 
-## Catalog notes
-- The URL in index.yml no longer opens the law: it redirects to the National People's Congress home page.
-- The law was amended on 2025-10-28, with effect from 2026-01-01, and many articles were renumbered (former Article 21 is now Article 23). These elements use the article numbers from before the amendment.
-
 ## What it covers
 | Part | What it is |
 |---|---|

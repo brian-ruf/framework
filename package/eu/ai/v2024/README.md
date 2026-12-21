@@ -2,9 +2,6 @@
 
 Framework package for **EU Artificial Intelligence (AI) Act (Regulation (EU) 2024/1689)** in the ZeroBias catalog. The EU AI Act sets risk-based rules for developing, supplying and using artificial intelligence in the European Union, from transparency duties and bans on certain practices to conformity assessment, risk management and human oversight for high-risk systems. This package covers selected articles, not the whole regulation.
 
-## Catalog notes
-- The Act was amended by Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI), published on 2026-07-24. index.yml points to the original 2024 text.
-
 ## What it covers
 | Part | What it is |
 |---|---|

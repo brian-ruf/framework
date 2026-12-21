@@ -2,9 +2,6 @@
 
 Framework package for **NIST SP 800-66 Rev. 2 - Implementing the HIPAA Security Rule: A Cybersecurity Resource Guide** in the ZeroBias catalog. NIST SP 800-66 Revision 2 (February 2024) is a guide to putting the HIPAA Security Rule into practice. The elements are the Security Rule sections and standards it covers.
 
-## Catalog notes
-- None of the 27 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|
