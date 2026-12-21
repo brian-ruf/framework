@@ -2,10 +2,6 @@
 
 Framework package for **NZ Health Information Security Framework for Suppliers** in the ZeroBias catalog. The Health Information Security Framework (HISF, HISO 10029) is Health New Zealand's set of security requirements for protecting health information. This package holds the guidance for suppliers to the health sector, HISO 10029.4, including HSUP68, which was added in the 2025 edition.
 
-## Catalog notes
-- The URL in index.yml no longer opens the document: it redirects to the Health New Zealand home page. Working links are under Official resources.
-- HML01 belongs to the guidance for medium to large organisations. It repeats HSUP01.
-
 ## What it covers
 | Part | What it is |
 |---|---|

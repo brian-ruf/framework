@@ -2,9 +2,6 @@
 
 Framework package for **Personal Data Protection Law (PDPL)** in the ZeroBias catalog. Saudi Arabia's Personal Data Protection Law (PDPL) governs how personal data is collected, processed, disclosed and transferred, and gives individuals rights over their data. The Saudi Data and AI Authority (SDAIA) publishes it.
 
-## Catalog notes
-- The bare numbers (2.1, 2.2, …) are retired duplicates of the "Article n" elements.
-
 ## What it covers
 | Part | What it is |
 |---|---|

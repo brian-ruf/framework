@@ -2,10 +2,6 @@
 
 Framework package for **OWASP Top 10 for LLM Applications** in the ZeroBias catalog. The OWASP Top 10 for LLM Applications lists the most critical security risks in applications built on large language models (LLMs).
 
-## Catalog notes
-- The package is labelled 2025, but its ten entries are not the 2025 list. They are an earlier list, with entries such as Insecure Plugin Design, Overreliance and Model Theft.
-- The 2025 list has different entries and numbering, for example LLM02 Sensitive Information Disclosure, LLM07 System Prompt Leakage and LLM10 Unbounded Consumption.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,10 +2,6 @@
 
 Framework package for **NIST SP 800-53 Rev. 5 - Security and Privacy Controls for Information Systems and Organizations** in the ZeroBias catalog. NIST SP 800-53 Revision 5 is a catalog of security and privacy controls for information systems and organizations. This package follows patch release 5.1.1 and includes the baselines from SP 800-53B.
 
-## Catalog notes
-- NIST issued Release 5.2.0 on 2025-08-27. It adds SA-15(13), SA-24 and SI-2(7) and revises other controls. Those changes are not in this package.
-- PM-30 (Supply Chain Risk Management Strategy) has no description.
-
 ## What it covers
 | Part | What it is |
 |---|---|

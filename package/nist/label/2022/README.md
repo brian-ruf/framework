@@ -2,9 +2,6 @@
 
 Framework package for **Recommended Criteria for Cybersecurity Labeling of Consumer Software** in the ZeroBias catalog. This NIST white paper (2022-02-04) recommends criteria for a cybersecurity label on consumer software, as directed by Executive Order 14028. The elements are its baseline technical criteria.
 
-## Catalog notes
-- The description in index.yml is wrong: it calls the paper a way to label cybersecurity controls.
-
 ## What it covers
 | Part | What it is |
 |---|---|

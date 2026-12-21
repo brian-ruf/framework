@@ -2,10 +2,6 @@
 
 Framework package for **CoSAI MCP Security** in the ZeroBias catalog. This framework comes from a white paper by the Coalition for Secure AI (CoSAI), an OASIS Open project. It describes security threats to systems that use the Model Context Protocol (MCP) and the controls that reduce them.
 
-## Catalog notes
-- The URL in index.yml returns 404. The paper moved to the `whitepapers/` folder of the same repository.
-- CoSAI updated the paper to version 2.0 on 2026-08-12. It now has a twelfth control section, 3.2.12 (MCP Protocol Version Transition), and security assurance profiles. This package has 11 controls and no profiles.
-
 ## What it covers
 | Part | What it is |
 |---|---|
