@@ -2,10 +2,6 @@
 
 Framework package for **Privacy Rights Act (CPRA) - November 2022 version** in the ZeroBias catalog. The California Privacy Rights Act (CPRA) amended the California Consumer Privacy Act (CCPA), which gives California residents rights over their personal information. The elements follow the statute, California Civil Code sections 1798.100 to 1798.135.
 
-## Catalog notes
-- The URL in index.yml opens a different document: draft CCPA regulations with changes published in November 2022, not the statute.
-- The California Privacy Protection Agency now publishes a CCPA statute effective 2026-01-01 and another effective 2027-01-01. This package is labelled as the November 2022 version.
-
 ## What it covers
 | Part | What it is |
 |---|---|

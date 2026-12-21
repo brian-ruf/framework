@@ -2,9 +2,6 @@
 
 Framework package for **Texas Consumer Data Protection Act** in the ZeroBias catalog. This Texas law (House Bill 4, 2023; Business and Commerce Code Chapter 541) gives Texas residents rights over their personal data and sets duties for the businesses that control or process it. In effect since 2024-07-01.
 
-## Catalog notes
-- The law's official short title is the Texas Data Privacy and Security Act. index.yml calls it the "Texas Consumer Data Protection Act".
-
 ## What it covers
 | Part | What it is |
 |---|---|

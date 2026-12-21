@@ -2,11 +2,6 @@
 
 Framework package for **Health Industry Cybersecurity Practices (HICP)** in the ZeroBias catalog. Health Industry Cybersecurity Practices (HICP) is a voluntary publication from the US Department of Health and Human Services (HHS) 405(d) program. It describes ten practices that small, medium and large health care organizations can use against common threats.
 
-## Catalog notes
-- All 88 elements carry only a code and no text.
-- The URL in index.yml no longer works: the phe.gov host does not resolve. HHS now publishes HICP at the address under Official resources.
-- index.yml does not say which HICP edition the codes follow. The practice names below are from the 2023 edition.
-
 ## What it covers
 | Part | What it is |
 |---|---|

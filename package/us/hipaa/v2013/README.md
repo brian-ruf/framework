@@ -2,10 +2,6 @@
 
 Framework package for **HIPAA Administrative Simplification (2013)** in the ZeroBias catalog. HIPAA Administrative Simplification covers the US rules on the security and privacy of protected health information and on breach notification (45 CFR Part 164). This package follows the March 2013 text published by the Department of Health and Human Services (HHS).
 
-## Catalog notes
-- 470 of the 557 live elements carry only a section number and no text. The bare Security Rule numbers are retired duplicates of the "§" elements.
-- Several Privacy Rule sections have been amended since 2013, most recently on 2026-11-19. The eCFR has the current text.
-
 ## What it covers
 | Part | What it is |
 |---|---|

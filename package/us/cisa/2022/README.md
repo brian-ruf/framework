@@ -2,10 +2,6 @@
 
 Framework package for **CISA Cross-Sector Cybersecurity Performance Goals (CPG)** in the ZeroBias catalog. The Cross-Sector Cybersecurity Performance Goals (CPGs) are a voluntary set of baseline cybersecurity practices from the US Cybersecurity and Infrastructure Security Agency (CISA) for critical infrastructure owners and operators.
 
-## Catalog notes
-- CISA released CPG 2.0 on 2025-12-11, reorganized around the NIST CSF 2.0 functions. This package holds the earlier goals (1.A to 5.A), and the URL in index.yml now opens the 2.0 page.
-- 22 elements carry only a number (1.1 to 8.3) and no text.
-
 ## What it covers
 | Part | What it is |
 |---|---|
