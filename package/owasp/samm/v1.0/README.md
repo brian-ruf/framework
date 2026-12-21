@@ -2,9 +2,6 @@
 
 Framework package for **OWASP SAMM v1.0** in the ZeroBias catalog. The OWASP Software Assurance Maturity Model (SAMM) helps organizations assess and improve how they build secure software. Each business function holds security practices, each practice has two streams, and each stream has activities at three maturity levels.
 
-## Catalog notes
-- The package is labelled version 1.0, but its content has the structure of SAMM 2.0: five business functions and fifteen security practices. Version 1.0 had four functions and twelve practices.
-
 ## What it covers
 | Part | What it is |
 |---|---|

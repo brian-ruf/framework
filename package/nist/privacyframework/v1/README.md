@@ -2,10 +2,6 @@
 
 Framework package for **NIST Privacy Framework 1.0** in the ZeroBias catalog. The NIST Privacy Framework 1.0 (January 2020) is a voluntary tool that helps organizations identify and manage privacy risk. The elements are its subcategory codes.
 
-## Catalog notes
-- NIST published Privacy Framework 1.1 as final on 2026-12-08, and the URL in index.yml now opens the page for 1.1.
-- None of the 100 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,10 +2,6 @@
 
 Framework package for **Secure Controls Framework 2026.3** in the ZeroBias catalog. The Secure Controls Framework (SCF) is a free catalog of cybersecurity and data privacy controls, published by the SCF Council and mapped to many laws, regulations and frameworks. This package holds version 2026.3.
 
-## Catalog notes
-- The SCF Council released 2026.4 on 2026-12-07. It is not in this package.
-- Version 2026.3 renumbered most controls, so control codes from earlier SCF versions often point to a different control here.
-
 ## What it covers
 | Part | What it is |
 |---|---|

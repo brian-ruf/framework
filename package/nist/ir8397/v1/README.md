@@ -2,10 +2,6 @@
 
 Framework package for **NIST IR 8397** in the ZeroBias catalog. NIST IR 8397, "Guidelines on Minimum Standards for Developer Verification of Software" (October 2021), recommends techniques that software developers should use at a minimum to test their code.
 
-## Catalog notes
-- The description in index.yml is wrong: it calls the report a framework for federal information system controls.
-- Section 2.6 of the report has no element.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,9 +2,6 @@
 
 Framework package for **OWASP Application Security Verification Standard** in the ZeroBias catalog. The OWASP Application Security Verification Standard (ASVS) is a list of security requirements for designing, building and testing web applications. This package follows version 4.0.3. Each chapter holds sections, and each section holds requirements.
 
-## Catalog notes
-- This is not the current version. OWASP published ASVS 5.0.0 on 2025-05-30, and the URL in index.yml now opens the page for 5.0.0.
-
 ## What it covers
 | Part | What it is |
 |---|---|

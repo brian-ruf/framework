@@ -2,9 +2,6 @@
 
 Framework package for **NIST Artificial Intelligence Risk Management Framework (AI RMF)** in the ZeroBias catalog. The NIST AI Risk Management Framework (AI RMF 1.0, 2023) is voluntary guidance for managing the risks of artificial intelligence systems. Each function holds categories (such as GOVERN 1.0) and subcategories.
 
-## Catalog notes
-- NIST released a draft of version 2.0 on 2026-12-09, with comments open until 2027-02-08. AI RMF 1.0 is still the published version.
-
 ## What it covers
 | Part | What it is |
 |---|---|

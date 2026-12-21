@@ -2,9 +2,6 @@
 
 Framework package for **NIST Design Tenets for Agent Identity Management Systems** in the ZeroBias catalog. These ten design tenets cover identity, authentication and authorization for AI and software agents. NIST proposed them on its Cybersecurity Insights blog on 2026-10-27.
 
-## Catalog notes
-- The source is a blog post that calls the tenets an initial set. It is not a formal NIST publication and has no SP, IR or CSWP number.
-
 ## What it covers
 | Part | What it is |
 |---|---|

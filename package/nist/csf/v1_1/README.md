@@ -2,10 +2,6 @@
 
 Framework package for **NIST Cybersecurity Framework (CSF) 1.1** in the ZeroBias catalog. The NIST Cybersecurity Framework (CSF) version 1.1 (April 2018) is a voluntary set of cybersecurity outcomes, organized into five functions. The elements are its subcategory codes.
 
-## Catalog notes
-- NIST released CSF 2.0 on 2024-02-26 (package `nist.csf.v2.framework`). The URL in index.yml opens the general CSF page, not version 1.1.
-- None of the 108 elements has text. Each carries only its number.
-
 ## What it covers
 | Part | What it is |
 |---|---|
