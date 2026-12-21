@@ -2,11 +2,6 @@
 
 Framework package for **Food & Drug Administration (FDA)** in the ZeroBias catalog. The regulation behind this package is 21 CFR Part 11, the US Food and Drug Administration (FDA) rule on electronic records and electronic signatures.
 
-## Catalog notes
-- 91 of the 138 elements are not FDA requirements. They are subcategories of the NIST AI Risk Management Framework (Govern, Map, Measure, Manage).
-- The 47 Part 11 elements carry only a section number and no text.
-- The URL in index.yml opens the 2012 edition of the Code of Federal Regulations. The current text is on the eCFR.
-
 ## What it covers
 | Part | What it is |
 |---|---|

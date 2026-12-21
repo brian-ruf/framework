@@ -2,10 +2,6 @@
 
 Framework package for **HIPAA Security Rule (includes mapping to NIST SP 800-66 R2)** in the ZeroBias catalog. The HIPAA Security Rule (45 CFR Part 164, Subpart C) sets national standards for protecting electronic protected health information held by covered entities and their business associates.
 
-## Catalog notes
-- The bare section numbers (164.306(a)(1), …) are retired duplicates of the "§" elements.
-- The framework name mentions a mapping to NIST SP 800-66 Revision 2. The package files contain no such mapping.
-
 ## What it covers
 | Part | What it is |
 |---|---|

@@ -2,9 +2,6 @@
 
 Framework package for **OR - Consumer Privacy Act (SB 619)** in the ZeroBias catalog. The Oregon Consumer Privacy Act (Senate Bill 619, 2023) gives Oregon consumers rights over their personal data and sets duties for the businesses that control or process it. In effect since 2024-07-01; codified at ORS 646A.570 to 646A.589.
 
-## Catalog notes
-- The bare numbers (3(1)(b), …) are retired duplicates of the "Section n" elements.
-
 ## What it covers
 | Part | What it is |
 |---|---|

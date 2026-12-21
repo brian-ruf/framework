@@ -2,11 +2,6 @@
 
 Framework package for **US Centers for Medicare & Medicaid Services MARS-E Document Suite, Version 2.0** in the ZeroBias catalog. MARS-E (Minimum Acceptable Risk Standards for Exchanges) is the Centers for Medicare & Medicaid Services (CMS) set of security and privacy controls for Affordable Care Act exchanges and the entities that administer them. This package follows version 2.0, from November 2015.
 
-## Catalog notes
-- CMS has replaced MARS-E. Its successor, ARC-AMPE (2025), states that it "supersedes and replaces MARS-E".
-- The 352 MARS-E elements carry only a control number and no text.
-- 18 elements are not MARS-E controls. They are CMMC Level 1 practices and the basic safeguarding clause for federal contractors.
-
 ## What it covers
 | Part | What it is |
 |---|---|

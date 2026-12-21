@@ -2,9 +2,6 @@
 
 Framework package for **Information Protection Act** in the ZeroBias catalog. The Tennessee Information Protection Act (Public Chapter 408 of 2023) gives Tennessee consumers rights over their personal information and sets duties for the businesses that control or process it. The elements use its Tennessee Code numbers.
 
-## Catalog notes
-- The URL in index.yml is House Amendment 348 to the bill, not the enacted law.
-
 ## What it covers
 | Part | What it is |
 |---|---|

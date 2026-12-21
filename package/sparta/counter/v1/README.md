@@ -2,10 +2,6 @@
 
 Framework package for **Space Attack Research & Tactic Analysis (SPARTA) Countermeasures** in the ZeroBias catalog. SPARTA (Space Attack Research & Tactic Analysis) is The Aerospace Corporation's catalog of tactics and techniques used against spacecraft. This package holds its countermeasures, not the tactics or techniques.
 
-## Catalog notes
-- SPARTA now lists 90 countermeasures. This package has 54 of them plus `CM001`, an identifier that is not on the SPARTA site.
-- `CM001` and `CM0076` have no name or text.
-
 ## What it covers
 | Part | What it is |
 |---|---|

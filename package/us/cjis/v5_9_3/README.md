@@ -2,9 +2,6 @@
 
 Framework package for **US DOJ / FBI - Criminal Justice Information Services (CJIS) Security Policy** in the ZeroBias catalog. The CJIS Security Policy is the FBI's set of minimum security requirements for anyone who accesses, stores or transmits criminal justice information (CJI). This package follows version 5.9.3.
 
-## Catalog notes
-- This is not the current version. The FBI has since released later ones, including 6.0 and 6.1 (effective 2026-06-26, according to the California Department of Justice).
-
 ## What it covers
 | Part | What it is |
 |---|---|
